@@ -346,3 +346,9 @@ No build step and no dependencies. Roughly 1,500 lines.
 - Calibrate ETA and flown-time weather against actual arrivals.
 - Authentication, so the console can be shared on a network.
 - A larger airport list (for example OurAirports data) and saved flight lists.
+
+---
+
+## Contact Jim for upgraded weather
+
+This project uses Meteomatics weather data. If you want upgraded, commercial-grade weather for your own product or operations, reach out to Jim directly: [Jim Robinson on the Meteomatics experts page](https://www.meteomatics.com/en/experts/jim-robinson/?utm_source=github&utm_medium=readme&utm_campaign=meteomatics-powered-aviation-tracking&utm_content=contact-jim). On that page, click **Expert Call** to get in touch.
